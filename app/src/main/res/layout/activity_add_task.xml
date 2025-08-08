@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/add_task_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".AddTaskActivity">
+
+    <!-- Name Label -->
+    <TextView
+        android:id="@+id/taskName_TextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Name Input -->
+    <EditText
+        android:id="@+id/taskName_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName"
+        android:hint="Enter task name"
+        app:layout_constraintTop_toTopOf="@id/taskName_TextView"
+        app:layout_constraintStart_toEndOf="@id/taskName_TextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp" />
+
+    <!-- Deadline Label -->
+    <TextView
+        android:id="@+id/deadline_TextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Deadline"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/taskName_edit"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <!-- DatePicker -->
+    <DatePicker
+        android:id="@+id/datePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:calendarViewShown="false"
+        android:datePickerMode="spinner"
+        app:layout_constraintTop_toBottomOf="@id/taskName_edit"
+        app:layout_constraintStart_toEndOf="@id/deadline_TextView"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Duration Label -->
+    <TextView
+        android:id="@+id/duration_textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Duration"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/datePicker"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <!-- Duration Input -->
+    <EditText
+        android:id="@+id/duration_ed"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Enter duration"
+        app:layout_constraintTop_toTopOf="@id/duration_textView"
+        app:layout_constraintStart_toEndOf="@id/duration_textView"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp" />
+
+    <!-- Descriptions Label -->
+    <TextView
+        android:id="@+id/Description_TextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Descriptions"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/duration_ed"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <!-- Descriptions Input -->
+    <EditText
+        android:id="@+id/dp_editText"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:inputType="textMultiLine"
+        android:hint="Enter descriptions"
+        app:layout_constraintTop_toTopOf="@id/Description_TextView"
+        app:layout_constraintStart_toEndOf="@id/Description_TextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp" />
+
+    <!-- Add Button -->
+    <Button
+        android:id="@+id/AddButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:onClick="onClickAddTask"
+        android:text="Add"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dp_editText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
